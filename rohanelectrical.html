@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rohan Electrical Pvt. Ltd.</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: #0b0b0b;
+      color: #e5e5e5;
+      line-height: 1.7;
+    }
+
+    header {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: rgba(0,0,0,0.8);
+      backdrop-filter: blur(10px);
+      padding: 20px 60px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      z-index: 1000;
+    }
+
+    header h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.6rem;
+      margin: 0;
+      color: #facc15;
+      letter-spacing: 1px;
+    }
+
+    nav a {
+      color: #e5e5e5;
+      margin-left: 30px;
+      text-decoration: none;
+      font-weight: 400;
+      transition: color 0.3s;
+    }
+
+    nav a:hover { color: #facc15; }
+
+    .hero {
+      height: 100vh;
+      background: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)),
+      url('https://images.unsplash.com/photo-1581092160613-b0c2c4e3c6f4?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 0 20px;
+    }
+
+    .hero h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 3rem;
+      color: #fff;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      max-width: 700px;
+      margin: auto;
+      font-size: 1.1rem;
+      color: #d4d4d4;
+    }
+
+    section {
+      padding: 100px 80px;
+    }
+
+    .section-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.2rem;
+      color: #facc15;
+      margin-bottom: 30px;
+    }
+
+    .about {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .about img {
+      width: 100%;
+      border-radius: 12px;
+    }
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+    }
+
+    .card {
+      background: #111;
+      padding: 30px;
+      border-radius: 12px;
+      border: 1px solid #1f1f1f;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+    }
+
+    .card h3 {
+      color: #fff;
+      margin-bottom: 10px;
+    }
+
+    .card p { color: #cfcfcf; }
+
+    .contact {
+      background: linear-gradient(to right, #111, #000);
+      border-radius: 16px;
+      padding: 60px;
+      text-align: center;
+    }
+
+    footer {
+      background: #000;
+      text-align: center;
+      padding: 30px;
+      color: #888;
+    }
+
+    @media (max-width: 900px) {
+      header { padding: 20px; }
+      section { padding: 80px 30px; }
+      .about { grid-template-columns: 1fr; }
+      .hero h2 { font-size: 2.2rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Rohan Electrical Pvt. Ltd.</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <div>
+      <h2>Powering Nepal with Excellence</h2>
+      <p>
+        Rohan Electrical Pvt. Ltd. delivers premium electrical solutions with
+        precision, safety, and trust—serving residential, commercial, and
+        industrial projects across Nepal.
+      </p>
+    </div>
+  </div>
+
+  <section id="about">
+    <div class="about">
+      <div>
+        <h2 class="section-title">About Us</h2>
+        <p>
+          Rohan Electrical Pvt. Ltd. is a trusted electrical service provider in
+          Nepal, specializing in high-quality electrical installation,
+          maintenance, and infrastructure solutions. We combine modern
+          technology with skilled workmanship to deliver reliable and elegant
+          results.
+        </p>
+        <p>
+          Our commitment to safety, durability, and premium standards sets us
+          apart in every project we undertake.
+        </p>
+      </div>
+      <img src="https://images.unsplash.com/photo-1604328698692-f76ea9498e76?auto=format&fit=crop&w=1200&q=80" alt="Electrical work">
+    </div>
+  </section>
+
+  <section id="services">
+    <h2 class="section-title">Our Services</h2>
+    <div class="services">
+      <div class="card">
+        <h3>Residential Electrical Work</h3>
+        <p>Premium wiring, lighting, and safety systems for modern homes.</p>
+      </div>
+      <div class="card">
+        <h3>Commercial & Industrial Projects</h3>
+        <p>Reliable electrical infrastructure for offices, factories, and malls.</p>
+      </div>
+      <div class="card">
+        <h3>Maintenance & Upgrades</h3>
+        <p>Inspection, repair, and modernization of existing systems.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="contact">
+      <h2 class="section-title">Contact Us</h2>
+      <p>Email: rohanelectrical@gmail.com</p>
+      <p>Phone: +977-XXXXXXXXXX</p>
+      <p>Location: Nepal</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Rohan Electrical Pvt. Ltd. | All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>
